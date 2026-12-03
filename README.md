@@ -14,6 +14,8 @@ Point your phone at any item (or type its name) and TiraBien tells you **which b
 
 ## Why
 
+Picture someone in a Málaga kitchen with a drink carton in one hand and a greasy pizza box in the other, standing in front of four bins and guessing. Most people want to recycle properly; they just do not know the rules, and the rules are not obvious. One wrong item can spoil a whole bag of good recycling, so a guess made with good intentions still ends up as rubbish. TiraBien is for that moment: point the phone, get the right bin and the reason, and see the nearest real container on the way out.
+
 In Spain roughly three in ten items in the yellow bin are not packaging at all (Ecoembes' own characterisation figures, 28.6 % in 2020). The mistakes are systematic and predictable: drink cartons put in the blue bin, thermal receipts and dirty napkins treated as paper, drinking glasses in the glass igloo, toys and toothbrushes in the yellow bin because they are plastic. TiraBien answers exactly those cases, with the reason.
 
 ## How the model decides
